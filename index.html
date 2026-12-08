@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel | Currículo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Fundo animado: grade, halos, linha de varredura e ícones flutuando -->
+  <div class="bg-layer" aria-hidden="true">
+    <i class="fa-solid fa-microchip bg-icon" style="top:12%; left:6%; font-size:3rem; animation-delay:0s;"></i>
+    <i class="fa-solid fa-database bg-icon" style="top:70%; left:10%; font-size:2.4rem; animation-delay:-3s;"></i>
+    <i class="fa-solid fa-robot bg-icon" style="top:25%; right:8%; font-size:3.4rem; animation-delay:-6s;"></i>
+    <i class="fa-solid fa-chart-line bg-icon" style="top:60%; right:12%; font-size:2.8rem; animation-delay:-9s;"></i>
+    <i class="fa-solid fa-code bg-icon" style="top:88%; left:45%; font-size:2.2rem; animation-delay:-4s;"></i>
+    <i class="fa-solid fa-network-wired bg-icon" style="top:6%; left:50%; font-size:2.6rem; animation-delay:-7s;"></i>
+    <i class="fa-solid fa-bolt bg-icon" style="top:42%; left:3%; font-size:2rem; animation-delay:-11s;"></i>
+    <i class="fa-solid fa-brain bg-icon" style="top:40%; right:4%; font-size:2.6rem; animation-delay:-2s;"></i>
+  </div>
+  <div class="scanline" aria-hidden="true"></div>
+
+  <div class="theme-switch" role="group" aria-label="Escolher tema">
+    <button id="btnLight" type="button"><i class="fa-solid fa-sun"></i> White</button>
+    <button id="btnDark" type="button"><i class="fa-solid fa-moon"></i> Dark</button>
+  </div>
+
+  <!-- SEÇÃO 1: Foto + frase de efeito -->
+  <header class="hero container">
+    <div class="hero-grid">
+      <div class="photo-wrap reveal">
+        <!-- Troque "foto.jpg" pelo arquivo da sua foto -->
+        <img class="photo" src="foto.jpg" alt="Foto de Daniel"
+             onerror="this.src='https://ui-avatars.com/api/?name=Daniel&size=400&background=0891b2&color=fff&font-size=0.4'">
+      </div>
+
+      <div class="reveal">
+        <h1>Daniel</h1>
+        <p class="role">Analista de Dados &amp; Automação</p>
+        <p class="quote"><span id="typed"></span><span class="cursor"></span></p>
+
+        <div class="contacts">
+          <a href="mailto:seuemail@exemplo.com"><i class="fa-solid fa-envelope"></i> seuemail@exemplo.com</a>
+          <a href="https://linkedin.com/in/seu-perfil"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/seu-usuario"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="tel:+5500000000000"><i class="fa-solid fa-phone"></i> (00) 00000-0000</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SEÇÃO 2: Experiência profissional -->
+  <section class="container">
+    <h2 class="section-title reveal"><i class="fa-solid fa-briefcase"></i> Experiência</h2>
+    <div class="timeline">
+      <article class="card reveal">
+        <h3>Analista de Dados Pleno</h3>
+        <p class="company">Nome da Empresa</p>
+        <span class="period">jan/2024 – atual</span>
+        <ul>
+          <li>Desenvolvimento de dashboards em Power BI para acompanhamento de vendas e estoque.</li>
+          <li>Automatização de relatórios em Excel avançado e Python, reduzindo horas de trabalho manual.</li>
+        </ul>
+      </article>
+
+      <article class="card reveal">
+        <h3>Assistente de Dados</h3>
+        <p class="company">Nome da Empresa Anterior</p>
+        <span class="period">mar/2022 – dez/2023</span>
+        <ul>
+          <li>Tratamento e consolidação de bases de dados de clientes e faturamento.</li>
+          <li>Criação de planilhas de controle e indicadores para a diretoria.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3: Formação -->
+  <section class="container">
+    <h2 class="section-title reveal"><i class="fa-solid fa-graduation-cap"></i> Formação</h2>
+    <div class="grid-2">
+      <div class="edu reveal">
+        <i class="fa-solid fa-university"></i>
+        <h3>Bacharelado em Sistemas de Informação</h3>
+        <p>Universidade Exemplo · 2019 – 2023</p>
+      </div>
+      <div class="edu reveal">
+        <i class="fa-solid fa-certificate"></i>
+        <h3>Certificação Power BI Data Analyst</h3>
+        <p>Microsoft · 2024</p>
+      </div>
+      <div class="edu reveal">
+        <i class="fa-solid fa-code"></i>
+        <h3>Curso de Python para Dados</h3>
+        <p>Plataforma Online · 2023</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4: Idiomas e habilidades -->
+  <section class="container">
+    <h2 class="section-title reveal"><i class="fa-solid fa-language"></i> Idiomas</h2>
+    <div class="grid-2">
+      <div class="lang-card reveal">
+        <header><span>Português</span><small>Nativo</small></header>
+        <div class="bar"><span data-level="100"></span></div>
+      </div>
+      <div class="lang-card reveal">
+        <header><span>Inglês</span><small>Intermediário (B1)</small></header>
+        <div class="bar"><span data-level="60"></span></div>
+      </div>
+    </div>
+
+    <div class="skills reveal">
+      <span><i class="fa-solid fa-table"></i>Excel Avançado</span>
+      <span><i class="fa-solid fa-chart-pie"></i>Power BI</span>
+      <span><i class="fa-brands fa-python"></i>Python</span>
+      <span><i class="fa-solid fa-diagram-project"></i>n8n / Make</span>
+      <span><i class="fa-solid fa-database"></i>SQL</span>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 5: Projetos -->
+  <section class="container">
+    <h2 class="section-title reveal"><i class="fa-solid fa-rocket"></i> Projetos</h2>
+    <div class="projects">
+      <article class="project reveal">
+        <div class="thumb"><i class="fa-solid fa-mug-saucer"></i></div>
+        <div class="body">
+          <h3>App de Orçamentos e Dashboard</h3>
+          <p>Sistema web para gestão de orçamentos, clientes e notas fiscais de uma distribuidora de bebidas.</p>
+          <div class="tags"><em>Next.js</em><em>Dashboard</em><em>Orçamentos</em></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="thumb"><i class="fa-solid fa-robot"></i></div>
+        <div class="body">
+          <h3>Automações com n8n e Make</h3>
+          <p>Fluxos que integram planilhas, e-mails e APIs para eliminar tarefas repetitivas de pequenos negócios.</p>
+          <div class="tags"><em>n8n</em><em>Make</em><em>APIs</em></div>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="thumb"><i class="fa-solid fa-chart-column"></i></div>
+        <div class="body">
+          <h3>Painel de Indicadores Comerciais</h3>
+          <p>Dashboard interativo em Power BI com metas, ranking de vendedores e análise de tendências.</p>
+          <div class="tags"><em>Power BI</em><em>DAX</em><em>Excel</em></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Daniel · Currículo</p>
+    <button class="print-btn" onclick="window.print()">
+      <i class="fa-solid fa-print"></i> Imprimir / PDF
+    </button>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
